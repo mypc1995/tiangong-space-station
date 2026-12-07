@@ -1,0 +1,4 @@
+# 统一以 LF 提交，避免 Windows 检出后 shell/python 脚本无法执行
+* text=auto eol=lf
+*.png binary
+*.jpg binary

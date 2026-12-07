@@ -1,0 +1,26 @@
+{
+  "name": "tiangong-space-station",
+  "version": "1.0.0",
+  "description": "天宫空间站 T 字基本构型（2022-11）可编辑 3D 模型查看器：参数化建模 + 舱段面板开合 + 剖切 + 出处标注 + glTF 导出，单文件离线运行",
+  "main": "build.mjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs"
+  },
+  "keywords": [
+    "tiangong",
+    "space-station",
+    "three.js",
+    "3d",
+    "webgl",
+    "gltf",
+    "cad"
+  ],
+  "author": "mypc1995",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.170.0"
+  }
+}

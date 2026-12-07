@@ -1,0 +1,21 @@
+[Unit]
+Description=Tiangong Space Station 3D Viewer (static file server)
+Documentation=file:///opt/tiangong-viewer/tiangong-viewer.html
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nobody
+Group=nobody
+WorkingDirectory=/opt/tiangong-viewer
+ExecStart=/usr/bin/python3 -m http.server 8088 --bind 0.0.0.0 --directory /opt/tiangong-viewer
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target
